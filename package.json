@@ -3,13 +3,24 @@
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
+    "@expo/vector-icons": "^15.1.1",
+    "@react-navigation/native": "^7.3.17",
     "expo": "~57.0.16",
+    "expo-document-picker": "~57.0.1",
+    "expo-image-picker": "~57.0.13",
     "expo-status-bar": "~57.0.1",
+    "ionicons": "^8.1.0",
     "react": "19.2.3",
-    "react-native": "0.86.2"
+    "react-dom": "19.2.3",
+    "react-ionicons": "^4.2.1",
+    "react-native": "0.86.2",
+    "react-native-vector-icons": "^5.0.0",
+    "react-native-web": "^0.21.2",
+    "react-navigation": "^5.0.0"
   },
   "devDependencies": {
     "@types/react": "~19.2.2",
+    "@types/react-native-vector-icons": "^6.4.18",
     "typescript": "~6.0.3"
   },
   "scripts": {
